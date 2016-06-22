@@ -13,3 +13,10 @@ Besides, Multiverso depends on MPI. You need to install [MSMPIv7(windows)]() or 
 Multiverso can be built on Windows with Visual Studio 2013. 
 
 ### Linux
+
+```
+make build
+cd build
+cmake ..
+make -j4
+```
