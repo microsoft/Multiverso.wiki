@@ -5,7 +5,7 @@ Multiverso provides a parameter server architecture to scale machine learning ta
 
 ## Example
 
-An Multiverse example is shown as follow. At the start of Multiverso program, we first initialize the Multiverso run-time environment. Then user create tables, the abstract for distributed shared data structure, for interacting with Multiverso. Through the \textit{get}/\textit{add} primitives of table interface, user can read and write the global shared parameters.
+An Multiverse example is shown as follow.
 
 ```
 #include <multiverso/multiverso.h>
@@ -37,11 +37,20 @@ Programming with Multiverso follows the following steps.
 
 1. Set the config and Init the Multiverso environment.
 
-          MV_SetFlag("sync", true);
+          MV_SetFlag("sync", true); // optional
           MV_Init(argc, argv);
 
-2. Create table, which is the 
+2. Create table, which is the abstraction 
 
+          auto table = MV_CreateTable(option);
+
+3. Write your main logic, for example your machine learning algorithm, by access the global parameter with Table API
+
+          // Your learning algorithm to produce delta
+          // ...
+          // Communicating with PS 
+          table->Add(delta.data(), delta.size());
+          table->Get(model.data(), model.size());
 
 4. Shutdown 
        
