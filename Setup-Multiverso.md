@@ -15,7 +15,7 @@ Multiverso can be built on Windows with Visual Studio 2013. Open the `Multiverso
 ### Linux
 
 ```
-make build
+mkdir build
 cd build
 cmake ..
 make -j4
