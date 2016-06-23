@@ -56,5 +56,5 @@ Programming with Multiverso follows the following steps.
        
           MV_Shutdown();
 
-For the detailed information about the API, please refer to the [API document]().
+For the detailed information about the API, please refer to the [API document](https://github.com/Microsoft/multiverso/wiki/API-document).
 
