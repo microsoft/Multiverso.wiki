@@ -9,6 +9,10 @@ For more details, please view our website [http://www.dmtk.io](http://www.dmtk.i
 Linux Installation
 
 ```
+git clone https://github.com/Microsoft/multiverso.git 
+
+cd multiverso/Applications/WordEmbedding
+
 cmake CMakeLists.txt
 
 make
@@ -16,25 +20,23 @@ make
 
 Windows Installation
 
-Get and build the DMTK Framework multiverso.
+  1) Get and build the DMTK Framework multiverso.
 
-Open distributed_word_embedding/distributed_word_embedding.sln, change configuration and platform to Release and x64, set the include and lib path of multiverso in project property.
+  2) Open Multiverso.sln, change configuration and platform to Release and x64, set the include and lib path of multiverso in WordEmbedding project property.
+ 
+  3) Enable openmp 2.0 support. To set this compiler option in the Visual Studio development environment,you need to:
 
-Enable openmp 2.0 support.
+     1. Open the **project's Property** Pages dialog box.
 
-To set this compiler option in the Visual Studio development environment
+     2. Expand the **Configuration Properties** node.
 
-1)Open the project's Property Pages dialog box. For details, see How to: Open Project Property Pages.
+     3. Expand the **C/C++** node.
 
-2)Expand the Configuration Properties node.
+     4. Select the **Language property** page.
 
-3)Expand the C/C++ node.
+     5. Modify the **OpenMP Support property**,change to "yes".
 
-4)Select the Language property page.
-
-5)Modify the OpenMP Support property.
-
-Build the solution.
+  4) Build the solution.
 
 ### How to run
 
