@@ -9,5 +9,5 @@ Here are some pages to get start.
 * [Multiverso API document](https://github.com/Microsoft/multiverso/wiki/API-document)
 * Multiverso applications
   * [Logistic Regression](https://github.com/Microsoft/multiverso/wiki/Logistic-Regression)
-  * [Word Embedding]()
+  * [Word Embedding](https://github.com/Microsoft/multiverso/wiki/Word-Embedding)
   * [LightLDA]()
