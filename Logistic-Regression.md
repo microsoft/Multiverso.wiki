@@ -16,7 +16,7 @@ To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc
 mpirun -m $machine_file LogisticRegression config_file_path
 ```
 
-### Configure File
+### Configure file
 
 Configure file is used to configure the setting of training. It is a text file, each line of which is formatted as `key=value`. Below is a simple example to show the format of the config file. Suppose we're going to train a linear model with 100000-dimensions features with FTRL. 
 
@@ -36,7 +36,7 @@ reader_type=bsparse
 output_file=D:/LogReg/ftrl.out
 ```
 
-### Basic Model Configure
+### Basic model configure
 * `regular_type`, default will use no regularization. Can also be [L1 / L2].
 * `objective_type`, [default / sigmoid / softmax / default]
 * `updater_type`, used when use no ps. [default / sgd / ftrl]
@@ -49,17 +49,17 @@ output_file=D:/LogReg/ftrl.out
 * `learning_rate`, initial learning rate for sgd updater
 * `regular_coef`, coefficient for regularization term 
 
-### Parameter Server Configure
+### Parameter server configure
 * `pipeline`, whether to pipeline the computation and communication
 * `sync_frequency`, if use no pipeline, the worker will pull model after each sync_frequency mini-batch
 
-### FTRL Model Configure
+### FTRL model configure
 * `alpha`
 * `beta`
 * `lambda1`
 * `lambda2`
 
-# File Configure
+### File configure
 * `init_model_file`, when provided, will load model data when init
 * `output_model_file`, path to save binary model data
 * `train_file`, training data
