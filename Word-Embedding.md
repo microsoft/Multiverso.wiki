@@ -34,7 +34,7 @@ Windows Installation
 
      4) Select the **Language property** page.
 
-     5. Modify the **OpenMP Support property**,change to "yes".
+     5) Modify the **OpenMP Support property**,change to "yes".
 
 4. Build the solution.
 
