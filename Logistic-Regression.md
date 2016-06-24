@@ -68,7 +68,7 @@ output_file=D:/LogReg/ftrl.out
 
 train_file and test_file can use semicolon to separate multiple files.
 
-# Reader Configure
+### Reader Configure
 Input file can be of different format. Use `reader_type` to specify the reader type.
 * default, for text file. Each line as 
 ```
@@ -89,6 +89,6 @@ label:weight value value value ...
 count(size_t)label(int)weight(double)key(size_t)key(size_t)...
 ```
 
-# Other configuration
+### Other configuration
 * `read_buffer_size`, use for reader to preload data. Should be larger than minibatch size * sync frequency.
 * `show_time_per_sample`, show statistic time after process each #show_time_per_sample sample, including computation, communication
