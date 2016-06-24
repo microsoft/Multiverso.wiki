@@ -8,6 +8,6 @@ Here are some pages to get start.
 * [Multiverso document](https://github.com/Microsoft/multiverso/wiki/Multiverso-document)
 * [Multiverso API document](https://github.com/Microsoft/multiverso/wiki/API-document)
 * Multiverso applications
-  * [Logistic Regression]()
+  * [Logistic Regression](https://github.com/Microsoft/multiverso/wiki/Logistic-Regression)
   * [Word Embedding]()
   * [LightLDA]()
