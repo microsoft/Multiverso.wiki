@@ -101,7 +101,7 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 * `binary` , 0 or 1,indicates whether to write all the embeddings vectors into binary format.
 * `output` , the output file to store all the embedding vectors.
 * `stopwords` , 0 or 1, whether to avoid training stop words.
-* `sw_file` , the stop words file storing all the stop words, valid when -stopwords = 1.
+* `sw_file` , the stop words file storing all the stop words, valid when stopwords = 1.
 
 ### Other configuration
 
@@ -109,11 +109,18 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 * `threads` , the thread number to run in one machine.
 * `epoch` , the epoch number.
 * `data_block_size` , default 1MB, the maximum bytes which a data block will store.
-* `max_preload_data_size` , default 8GB, the maximum data size(bytes) which multiverse_WordEmbedding will preload.It could help you control memory efficiently.
+* `max_preload_data_size` , default 8GB, the maximum data size(bytes) which program will preload. It could help you control memory efficiently.
 * `server_endpoint_file` , server ZMQ socket endpoint file in MPI - free version.
 
 ## OutPut File Format
-
-
+Below is an example of output file. You could use the word embedding in other tasks easily.All of values are separated by whitespace.
+```
+word_number_m word_embeeding_size_n
+word_name_1 dimension_1_of_word_1 dimension_2_of_word_1 ... dimension_n_of_word_1
+word_name_2 dimension_1_of_word_2 dimension_2_of_word_2 ... dimension_n_of_word_2
+word_name_3 dimension_1_of_word_3 dimension_2_of_word_3 ... dimension_n_of_word_3
+...
+word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_m
+```
 ## Performance
 
