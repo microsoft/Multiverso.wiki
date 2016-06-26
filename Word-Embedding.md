@@ -84,17 +84,23 @@ set is_pipeline=1
 mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipeline %is_pipeline% -max_preload_data_size %max_preload_data_size% -alpha %alpha% -data_block_size %data_block_size% -train_file %train_file% -output %output% -threads %threads% -size %size% -binary %binary% -cbow %cbow% -epoch %epoch% -negative %negative% -hs %hs% -sample %sample% -min_count %mincount% -window %window% -stopwords %stopwords% -sw_file %sw_file% -read_vocab %read_vocab% -use_adagrad %use_adagrad%  2>&1 1>%log_file%
 ```
 
-### Basic model configure
+### Basic Model Setting
+* `size`, word embedding size.
+* `cbow`, 0 or 1, default 1, whether to use cbow, otherwise skip-gram.
+* `alpha`, initial learning rate, usually set to 0.025.
+* `window`, the window size.
+* `sample`, the sub - sample size, default is 1e-3.
+* `hs` , 0 or 1, default 1, whether to use hierarchical softmax, otherwise negative-sampling. when hs = 1,negative must be 0.
+* `negative` , the negative word count in negative sampling, please set it to 0 when hs = 1.
+* `min_count` , words with lower frequency than min_count is removed from dictionary.
+* `use_adagrad` , 0 or 1, whether to use adagrad to adjust learning rate.
 
-### Parameter server configure
-
-### FTRL model configure
-
-### File configure
-
-### Reader Configure
+### File Setting
 
 ### Other configuration
+
+## OutPut File Format
+
 
 ## Performance
 
