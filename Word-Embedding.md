@@ -132,5 +132,7 @@ We report the performance of the DWE tool on the English versions of Wiki2014 an
 | DMTK Word2Vec   | Clueweb09(en) | 143,820,387,816 |     300     |    8    |         62.6%        | 68.6% |
 
 _* The dataset statistics are got after data preprocessing._
+
 _* [Analogical reasoning](http://arxiv.org/pdf/1301.3781.pdf) is evaluated by accuracy._
+
 _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html) is evaluated by Spearman's Rank._
