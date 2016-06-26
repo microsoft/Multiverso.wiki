@@ -105,7 +105,12 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 
 ### Other configuration
 
-
+* `is_pipeline` , 0 or 1, whether to use pipeline.
+* `threads` , the thread number to run in one machine.
+* `epoch` , the epoch number.
+* `data_block_size` , default 1MB, the maximum bytes which a data block will store.
+* `max_preload_data_size` , default 8GB, the maximum data size(bytes) which multiverse_WordEmbedding will preload.It could help you control memory efficiently.
+* `server_endpoint_file` , server ZMQ socket endpoint file in MPI - free version.
 
 ## OutPut File Format
 
