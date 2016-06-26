@@ -124,3 +124,13 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 ```
 ## Performance
 
+We report the performance of the DWE tool on the English versions of Wiki2014 and Clueweb09. The statistics* of these datasets and the performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
+
+
+* The dataset statistics are got after data preprocessing.
+
+Remarks
+
+* All the above experiments were run with the configuration of CBOW + negative sampling. For DWE, ASP was used as the mechanism for parameter update and the data block size is set as 1GB.
+* Given that the Clueweb09 dataset is very large, we only went through the data once during the training process (one training epoch). For the Wiki2014 dataset, the results were obtained by going through 20 epochs.
+* The results clearly show that DWE can achieve good speed up by leveraging the DMTK framework as compared to the original Word2Vec algorithm.
