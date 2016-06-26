@@ -4,7 +4,7 @@ The Distributed Word Embedding tool is a parallelization of the Word2Vec algorit
 
 For more details, please view our website [http://www.dmtk.io](http://www.dmtk.io).
 
-##How to install
+## How to install
 
 Linux Installation
 
@@ -26,9 +26,19 @@ Windows Installation
  
 3. Enable openmp 2.0 support. To set this compiler option in the Visual Studio development environment,you need to:
 
+     1) Open the **project's Property** Pages dialog box.
+
+     2) Expand the **Configuration Properties** node.
+
+     3) Expand the **C/C++** node.
+
+     4) Select the **Language property** page.
+
+     5) Modify the **OpenMP Support property**,change to "yes".
+
 4. Build the solution.
 
-### How to run
+## How to run
 
 For single machine training, run 
 ```
@@ -37,14 +47,42 @@ set param_name = param_value
 WordEmbedding.exe -param_name %param_name% 
 ```
 
-To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you can create a run.cat like that:
+To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you can create a run.bat like that:
 ```
 set param_name = param_value
 
 mpiexec.exe -machinefile machine_file_path -port port_number WordEmbedding.exe -param_name %param_name% 
 ```
 
-### Configure file
+## Parameters Setting
+There are some parameters that need to set in Word2Vec experiments.Here is an example to show the format of run.bat. Suppose we're going to train a cbow model which negative number is 5 with 300-dimensions word embedding.
+
+```
+set size=300
+set text=enwiki2014
+set read_vocab="D:\Users\v-xuehui\Run\enwiki2014_vocab_m5.txt"
+set train_file="D:\Users\v-xuehui\Run\enwiki2014"
+set binary=1
+set cbow=1
+set alpha=0.01
+set epoch=20
+set window=5
+set sample=0
+set hs=0
+set negative=5
+set threads=15
+set mincount=5
+set sw_file="D:\Users\v-xuehui\Run\stopwords_simple.txt"
+set stopwords=5
+set data_block_size=100000000
+set max_preload_data_size=300000000
+set use_adagrad=0
+set output=%text%_%size%_f.bin
+set log_file= %text%_%size%.log
+set is_pipeline=1
+
+mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipeline %is_pipeline% -max_preload_data_size %max_preload_data_size% -alpha %alpha% -data_block_size %data_block_size% -train_file %train_file% -output %output% -threads %threads% -size %size% -binary %binary% -cbow %cbow% -epoch %epoch% -negative %negative% -hs %hs% -sample %sample% -min_count %mincount% -window %window% -stopwords %stopwords% -sw_file %sw_file% -read_vocab %read_vocab% -use_adagrad %use_adagrad%  2>&1 1>%log_file%
+```
 
 ### Basic model configure
 
