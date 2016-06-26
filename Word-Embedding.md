@@ -85,19 +85,27 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 ```
 
 ### Basic Model Setting
-* `size`, word embedding size.
-* `cbow`, 0 or 1, default 1, whether to use cbow, otherwise skip-gram.
-* `alpha`, initial learning rate, usually set to 0.025.
-* `window`, the window size.
-* `sample`, the sub - sample size, default is 1e-3.
-* `hs` , 0 or 1, default 1, whether to use hierarchical softmax, otherwise negative-sampling. when hs = 1,negative must be 0.
+* `size` , word embedding size.
+* `cbow` , 0 or 1, default 1, whether to use cbow, otherwise skip-gram.
+* `alpha` , initial learning rate, usually set to 0.025.
+* `window` , the window size.
+* `sample` , the sub - sample size, default is 1e-3.
+* `hs` , 0 or 1,default 1, whether to use hierarchical softmax, otherwise negative-sampling. when hs = 1,negative must be 0.
 * `negative` , the negative word count in negative sampling, please set it to 0 when hs = 1.
 * `min_count` , words with lower frequency than min_count is removed from dictionary.
 * `use_adagrad` , 0 or 1, whether to use adagrad to adjust learning rate.
 
 ### File Setting
+* `train_file` , the training corpus file, e.g.enwik2014.
+* `read_vocab` , the file to read all the vocab counts info.
+* `binary` , 0 or 1,indicates whether to write all the embeddings vectors into binary format.
+* `output` , the output file to store all the embedding vectors.
+* `stopwords` , 0 or 1, whether to avoid training stop words.
+* `sw_file` , the stop words file storing all the stop words, valid when -stopwords = 1.
 
 ### Other configuration
+
+
 
 ## OutPut File Format
 
