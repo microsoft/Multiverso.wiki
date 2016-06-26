@@ -126,7 +126,10 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 
 We report the performance of the DWE tool on the English versions of Wiki2014 and Clueweb09. The statistics* of these datasets and the performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
 
-![](C:\Users\v-xuehui\Desktop\performance.png)
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 _* The dataset statistics are got after data preprocessing._
 
