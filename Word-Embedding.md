@@ -132,9 +132,5 @@ We report the performance of the DWE tool on the English versions of Wiki2014 an
 | DMTK Word2Vec   | Clueweb09(en) | 143,820,387,816 |     300     |    8    |         62.6%        | 68.6% |
 
 _* The dataset statistics are got after data preprocessing._
-
-Remarks
-
-* All the above experiments were run with the configuration of CBOW + negative sampling. For DWE, ASP was used as the mechanism for parameter update and the data block size is set as 1GB.
-* Given that the Clueweb09 dataset is very large, we only went through the data once during the training process (one training epoch). For the Wiki2014 dataset, the results were obtained by going through 20 epochs.
-* The results clearly show that DWE can achieve good speed up by leveraging the DMTK framework as compared to the original Word2Vec algorithm.
+_* [Analogical reasoning](http://arxiv.org/pdf/1301.3781.pdf) is evaluated by accuracy._
+_* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html) is evaluated by Spearman's Rank._
