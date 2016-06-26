@@ -9,8 +9,6 @@ For more details, please view our website [http://www.dmtk.io](http://www.dmtk.i
 Linux Installation
 
 ```
-git clone https://github.com/Microsoft/multiverso.git 
-
 cd multiverso/Applications/WordEmbedding
 
 cmake CMakeLists.txt
