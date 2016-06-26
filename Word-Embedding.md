@@ -125,10 +125,8 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 ## Performance
 
 We report the performance of the DWE tool on the English versions of Wiki2014 and Clueweb09. The statistics* of these datasets and the performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
- Program | Dataset | Token | Vocabulary Size | Dimension | Machine | Accuracy on analogical reasoning task | Spearman's Rank on similarity 353(ws353) dataset 
- ----- | ----- | ----- | ----- | ----- | ----- | ----- | ------ 
- Google Word2Vec | Wiki2014(en) | 3,402,883,423 | 2,043,680 | 300 | 1 | 60.9% | 61.5%
- DMTK Word2Vec | Clueweb09(en) | 143,820,387,816 |10,784,180 | 300 | 62.6% | 68.6%
+
+![](C:\Users\v-xuehui\Desktop\performance.png)
 
 _* The dataset statistics are got after data preprocessing._
 
