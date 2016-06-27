@@ -1,6 +1,6 @@
 # Setup Multiverso
 
-You can build the source code of Multiverso and install on your machines. This page gives the installation guild. To get Multiverso source code, run
+You can build the source code of Multiverso and install on your machines. This page gives the installation guide. To get Multiverso source code, run
 
 ```
 git clone https://github.com/Microsoft/multiverso.git
