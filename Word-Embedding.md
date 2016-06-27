@@ -101,7 +101,7 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 * `stopwords` , 0 or 1, whether to avoid training stop words.
 * `sw_file` , the stop words file storing all the stop words, valid when stopwords = 1.
 
-### Other configuration
+### Other Configuration
 
 * `is_pipeline` , 0 or 1, whether to use pipeline.
 * `threads` , the thread number to run in one machine.
