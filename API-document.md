@@ -52,7 +52,7 @@
 
   * API: 
               template <OptionType>
-              typename OptionType::WorkerTableType* CreateTable<OptionType>(const OptionType& option);
+              typename OptionType::WorkerTableType* CreateTable<OptionType>(const OptionType& option)
 
   * Argument: option: 
   * Return value: handler for table access. See [Table API](https://github.com/Microsoft/multiverso-next/wiki/Table) 
@@ -95,7 +95,7 @@ class ArrayTable
             ArrayWorker<int>* table = MV_CreateTable(option);
 
 2. **Get** -- Get the latest parameters from server
-  * API: `void Get(T* data, size_t size);`
+  * API: `void Get(T* data, size_t size)`
   * Argument: a user-allocated array.
   * Note: the request is blocking call. When the call finishes, the array represented by `data` stores the latest parameters.
 
@@ -124,7 +124,7 @@ class MatrixTable
             MatrixWorker<int>* table = MV_CreateTable(option);
 
 2. **Get** -- Get the whole from server
-  * API: `void Get(T* data, size_t size);`
+  * API: `void Get(T* data, size_t size)`
   * Argument: `data` is a user-allocated buffer, with `size` equal to `num_rows * num_cols`
   * Note: the request is blocking call. When the call finishes, the array represented by `data` stores the latest parameters.
 
