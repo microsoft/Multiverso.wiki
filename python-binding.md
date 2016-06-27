@@ -21,6 +21,6 @@ nosetests
 
 
 ## Documentation
-* [Tutorial](./docs/TUTORIAL.md)
+* [Tutorial](https://github.com/Microsoft/multiverso/wiki/Multiverso-python-binding-tutorial)
 * Api documents are written as docstrings in the python source code.
 * [Benchmark](./docs/BENCHMARK.md)
