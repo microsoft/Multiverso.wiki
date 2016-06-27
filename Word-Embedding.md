@@ -85,12 +85,12 @@ set hs=0
 set negative=5
 set threads=15
 set mincount=5
-set sw_file="D:\Users\v-xuehui\Run\stopwords_simple.txt"
+set sw_file="D:\Users\xxxx\Run\stopwords_simple.txt"
 set stopwords=5
 set data_block_size=100000000
 set max_preload_data_size=300000000
 set use_adagrad=0
-set output=%text%_%size%_f.bin
+set output=%text%_%size%.bin
 set log_file= %text%_%size%.log
 set is_pipeline=1
 
