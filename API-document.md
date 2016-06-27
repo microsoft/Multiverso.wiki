@@ -17,7 +17,7 @@
 
 4. **MV_Size** -- Get the number of processes of current job 
   * API: `int MV_Size()`
-  * Return value: number of process of current job
+  * Return value: number of processes of current job
 
 5. **MV_NumWorkers** -- Get the number of workers
   * API: `int MV_NumWorkers()`
