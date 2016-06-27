@@ -34,7 +34,7 @@
 8. **MV_ServerId** -- Get the server id of current process
   * API: `int MV_ServerId()`
   * Return value: server id of current node, -1 if there is no server in current process
-  * Note: Each Multiverse job contains several processes, running in a group of machines. Each process has a unique id(`MV_Rank`), ranging from 0 to N-1. N is the number of processes (`MV_Size`). Each process may has a role, which can be either a worker(`MV_WorkerId`, from 0 to `MV_NumWorkers`-1), or a server(`MV_Serverid`, from 0 to `MV_NumServers`-1) or both.
+  * Note: Each Multiverso job contains several processes, running in a group of machines. Each process has a unique id(`MV_Rank`), ranging from 0 to N-1. N is the number of processes (`MV_Size`). Each process may has a role, which can be either a worker(`MV_WorkerId`, from 0 to `MV_NumWorkers`-1), or a server(`MV_Serverid`, from 0 to `MV_NumServers`-1) or both.
 
 9. **MV_SetFlag** -- Set the flag in Multiverso 
   * API: `void MV_SetFlag<T>(const std::string& key, const T& value)`
