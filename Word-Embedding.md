@@ -45,7 +45,22 @@ set param_name = param_value
 WordEmbedding.exe -param_name %param_name% 
 ```
 
-To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you can create a run.bat like that:
+To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you need to determine which machines you will used,and make a machine file like that:
+
+```
+msraml-srv06
+msraml-srv07
+msraml-srv08
+msraml-srv09
+```
+
+And you need to setup a listening process in every machine:
+
+```
+smpd.exe -d -p port_number
+```
+
+you can create a run.bat like that and run it:
 ```
 set param_name = param_value
 
