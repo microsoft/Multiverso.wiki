@@ -73,8 +73,8 @@ There are some parameters that need to set in Word2Vec experiments.Here is an ex
 ```
 set size=300
 set text=enwiki2014
-set read_vocab="D:\Users\v-xuehui\Run\enwiki2014_vocab_m5.txt"
-set train_file="D:\Users\v-xuehui\Run\enwiki2014"
+set read_vocab="D:\Users\xxxx\Run\enwiki2014_vocab_m5.txt"
+set train_file="D:\Users\xxxx\Run\enwiki2014"
 set binary=1
 set cbow=1
 set alpha=0.01
