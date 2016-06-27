@@ -4,7 +4,7 @@
 
 **Header file**: `#include <multiverso.h>`
 
-1. **MV_Init** -- Init the Multiverse environment
+1. **MV_Init** -- Init the Multiverso environment
   * API: `void MV_Init(int* argc, char* argv[])`
   * Argument: argc: pointer to number of arguments; <br>   argv: Argument vector
 
