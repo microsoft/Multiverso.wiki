@@ -6,7 +6,7 @@ This package can leverage multiple machines and GPUs to speed up the torch
 programs.
 
 ## Requirements
-Build multiverso successfully by following the [README > build](../../README.md#build).
+Build multiverso successfully by following the [README > build](https://github.com/Microsoft/multiverso/blob/master/README.md#build).
 
 ## Installation
 
