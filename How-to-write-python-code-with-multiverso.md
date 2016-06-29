@@ -1,6 +1,6 @@
 # How to write python code with multiverso
-1. You could start with the [test example](../multiverso/tests/test_multiverso.py) to learn the basic use of multiverso apis.
-1. Try the [examples](../examples/): The links of the original version are listed at the header part. All the modifications are commented with `# MULTIVERSO: XXX` and you can compare them with the original one.
+1. You could start with the [test example](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/tests/test_multiverso.py) to learn the basic use of multiverso apis.
+1. Try the [examples](https://github.com/Microsoft/multiverso/tree/master/binding/python/examples): The links of the original version are listed at the header part. All the modifications are commented with `# MULTIVERSO: XXX` and you can compare them with the original one.
 
 
 Here is a typical usage of multiverso python binding.
