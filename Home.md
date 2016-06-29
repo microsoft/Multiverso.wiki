@@ -12,8 +12,8 @@ Here are some pages to get start.
   * [Word Embedding](https://github.com/Microsoft/multiverso/wiki/Word-Embedding)
   * [LightLDA]()
   * Deep Learning
-    * [Torch](https://github.com/Microsoft/fb.resnet.torch/)
-    * [Theano](https://github.com/Microsoft/multiverso/blob/master/binding/python/examples/theano/lasagne/Deep_Residual_Learning_CIFAR-10.py)
+    * [Torch](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Binding-Benchmark)
+    * [Theano](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Binding-Benchmark)
 * Multiverso binding
   * [lua](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Lua-Binding)
   * [python](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Theano-Lasagne-Binding)
