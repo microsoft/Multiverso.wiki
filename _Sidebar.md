@@ -2,7 +2,7 @@
 * [Overview]()
 
 **Multiverso**
-* [Overview](https://github.com/Microsoft/multiverso/wiki/Overview)
+* [Overview](https://github.com/Microsoft/multiverso/wiki)
 * [Multiverso setup](https://github.com/Microsoft/multiverso/wiki/Setup-Multiverso)
 * [Multiverso document](https://github.com/Microsoft/multiverso/wiki/Multiverso-document)
 * [Multiverso API document](https://github.com/Microsoft/multiverso/wiki/API-document)
