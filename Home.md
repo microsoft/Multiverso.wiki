@@ -15,5 +15,5 @@ Here are some pages to get start.
     * [Torch](https://github.com/Microsoft/fb.resnet.torch/)
     * [Theano](https://github.com/Microsoft/multiverso/blob/master/binding/python/examples/theano/lasagne/Deep_Residual_Learning_CIFAR-10.py)
 * Multiverso binding
-  * [lua](./lua)
+  * [lua](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Lua-Binding)
   * [python](./python)
