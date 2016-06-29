@@ -11,7 +11,7 @@ Build multiverso successfully by following the [README > build](https://github.c
 ## Installation
 
 **NOTE**: Before installation, you need to make sure have `libmultiverso.so`
-build successfully according to [Requirements](README.md#Requirements).
+build successfully according to [Requirements](#Requirements).
 
 ```
 make install
