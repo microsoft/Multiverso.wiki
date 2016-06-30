@@ -77,10 +77,10 @@ set read_vocab="D:\Users\xxxx\Run\enwiki2014_vocab_m5.txt"
 set train_file="D:\Users\xxxx\Run\enwiki2014"
 set binary=1
 set cbow=1
-set alpha=0.01
+set alpha=0.05
 set epoch=20
 set window=5
-set sample=0
+set sample=0.001
 set hs=0
 set negative=5
 set threads=15
@@ -137,15 +137,17 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 ```
 ## Performance
 
-We report the performance of the DWE tool on the English versions of Wiki2014 and Clueweb09. The statistics* of these datasets and the performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
+We report the performance of the DWE tool on the English versions of Wiki2014. The statistics* of these datasets and the performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
 
-| Progarm Name    |    Dataset    |      Token      |   Dimension | Machine | Analogical reasoning | WS353 |
-| --------------- | ------------- | --------------- | ----------- | ------- | -------------------- | ----- |
-| Google Word2Vec | Wiki2014(en)  | 340,288,3423    |     300     |    1    |         60.9%        | 61.5% |
-| DMTK Word2Vec   | Clueweb09(en) | 143,820,387,816 |     300     |    8    |         62.6%        | 68.6% |
+| Progarm Name    |    Dataset   |      Token      |   Dimension | Machine | Analogical reasoning | WS353 | Time   | 
+| --------------- | ------------ | --------------- | ----------- | ------- | -------------------- | ----- | ------ |
+| Google Word2Vec | Wiki2014(en) | 340,288,3423    |     300     |    1    |         60.9%        | 61.5% | 61800s |
+| DMTK Word2Vec   | Wiki2014(en) | 340,288,3423    |     300     |    4    |         65.3%        | 75.1% | 23484s |
 
 _* The dataset statistics are got after data preprocessing._
 
 _* [Analogical reasoning](http://arxiv.org/pdf/1301.3781.pdf) is evaluated by accuracy._
 
 _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html) is evaluated by Spearman's Rank._
+
+* _All the above experiments were run with the configuration of CBOW + negative sampling 5. For DWE, the data block size is set as 100MB._
