@@ -6,6 +6,9 @@ Perform CIFAR-10 classification with residual networks implementation based on L
 ## Codebase
 [Deep_Residual_Learning_CIFAR-10](https://github.com/Microsoft/multiverso/blob/master/binding/python/examples/theano/lasagne/Deep_Residual_Learning_CIFAR-10.py)
 
+## Setup
+Please follow [this guide](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Theano-Lasagne-Binding) to setup your environment.
+
 ## Hardware
 |||
 | -------- |:--------:|
