@@ -8,6 +8,9 @@ Perform CIFAR-10 classification with torch resnet implementation.
 
 [Microsoft/fb.resnet.torch multiverso branch](https://github.com/Microsoft/fb.resnet.torch/tree/multiverso)
 
+## Setup
+Please follow [this guide](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Lua-Binding) to setup your environment.
+
 ## Hardware
 
 - **Hosts** : 1
