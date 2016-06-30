@@ -156,23 +156,23 @@ _* All the above experiments were run with the configuration of CBOW + negative 
 
 ### For High Quality Of Word Embedding
 
-1. Adjust the learning rate  `alpha`. You can try different learning rate according to convergence of every epoch.
+* Adjust the learning rate  `alpha`. You can try different learning rate according to convergence of every epoch.
 
-2. For small dataset, you can try Skip-gram and set`cbow = 0`. For large dataset, you can try `cbow = 1`.
+* For small dataset, you can try Skip-gram and set`cbow = 0`. For large dataset, you can try `cbow = 1`.
 
-3. A small `sample` value may improve the performance of word embedding.
+* A small `sample` value may improve the performance of word embedding.
 
-4. The init value of word embedding are randomly sample from Uniform[-0.5/embedding_size , 0.5/embedding]. Please consider before you change it. 
+* The init value of word embedding are randomly sample from Uniform[-0.5/embedding_size , 0.5/embedding]. Please consider before you change it. 
 
-5. Finally, dataset is really important.
+* Finally, dataset is really important.
 
 ### For Speed
 
-1.
+* Hierarchical softmax could get high quality word embedding in few epoch. But Negative sample is more fast and their performance are same when converged. You can set `hs = 0` and change `negative`.
 
-2.
+* `is_pipeline = 0` means the training model will train and request parameters in parallel. Which could help to reduce the training time. 
 
-3.
+* You could try setting a larger number of `threads` with the risk of lower accuracy of analogical reasoning task.
 
 
 
