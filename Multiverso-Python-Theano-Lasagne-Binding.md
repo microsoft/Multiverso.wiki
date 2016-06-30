@@ -11,6 +11,8 @@ Multiverso is a parameter server framework for distributed machine learning. Thi
 1. Install the multiverso
     * On linux: Please follow the [README](https://github.com/Microsoft/multiverso/blob/master/README.md#build) to build and install multiverso.
     * On windows: You need MSBuild.exe installed and make sure your system can find it in the $PATH. Then you should run [build_dll.bat](https://github.com/Microsoft/multiverso/blob/master/src/build_dll.bat) to build the .dll file and install the .dll. There isn't auto-installer for windows now, so you have to copy the .dll to either system $PATH or the multiverso package folder.
+1. Install the requirements
+    * `gfortran` is required by scipy. You can install it by `sudo apt-get install gfortran` on ubuntu.
 1. Install python binding with the command `sudo python setup.py install`
 
 
