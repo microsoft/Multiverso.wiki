@@ -150,4 +150,23 @@ _* [Analogical reasoning](http://arxiv.org/pdf/1301.3781.pdf) is evaluated by ac
 
 _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html) is evaluated by Spearman's Rank._
 
-* _All the above experiments were run with the configuration of CBOW + negative sampling 5. For DWE, the data block size is set as 100MB._
+_* All the above experiments were run with the configuration of CBOW + negative sampling 5. For DWE, the data block size is set as 100MB._
+
+## Traning Suggestion
+
+### For high quality of word embedding
+
+1. Adjust the learning rate  `alpha`. You can try different learning rate according to convergence of every epoch.
+
+2. For small dataset, you can try skip-gram.For large dataset,please use CBOW.
+
+3. 
+
+4.
+### For speed
+
+
+
+
+
+
