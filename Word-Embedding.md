@@ -125,7 +125,7 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 * `max_preload_data_size` , default 8GB, the maximum data size(bytes) which program will preload. It could help you control memory efficiently.
 * `server_endpoint_file` , server ZMQ socket endpoint file in MPI - free version.
 
-## OutPut File Format
+## Output File Format
 Below is an example of output file. You could use the word embedding in other tasks easily.All of values are separated by whitespace.
 ```
 word_number_m word_embeeding_size_n
@@ -154,18 +154,25 @@ _* All the above experiments were run with the configuration of CBOW + negative 
 
 ## Traning Suggestion
 
-### For high quality of word embedding
+### For High Quality Of Word Embedding
 
 1. Adjust the learning rate  `alpha`. You can try different learning rate according to convergence of every epoch.
 
-2. For small dataset, you can try skip-gram.For large dataset,please use CBOW.
+2. For small dataset, you can try Skip-gram and set`cbow = 0`. For large dataset, you can try `cbow = 1`.
 
-3. 
+3. A small `sample` value may improve the performance of word embedding.
 
-4.
-### For speed
+4. The init value of word embedding are randomly sample from Uniform[-0.5/embedding_size , 0.5/embedding]. Please consider before you change it. 
 
+5. Finally, dataset is really important.
 
+### For Speed
+
+1.
+
+2.
+
+3.
 
 
 
