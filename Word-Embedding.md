@@ -141,7 +141,7 @@ We report the performance of the DWE tool on the English versions of Wiki2014. T
 
 | Progarm Name    |    Dataset   |      Token      |   Dimension | Machine | Analogical reasoning | WS353 | Time   | 
 | --------------- | ------------ | --------------- | ----------- | ------- | -------------------- | ----- | ------ |
-| Google Word2Vec | Wiki2014(en) | 340,288,3423    |     300     |    1    |         60.9%        | 61.5% | 52340s |
+| Google Word2Vec | Wiki2014(en) | 340,288,3423    |     300     |    1    |         62.7%        | 64.4% | 52340s |
 | DMTK Word2Vec   | Wiki2014(en) | 340,288,3423    |     300     |    4    |         65.3%        | 75.1% | 23484s |
 
 _* The dataset statistics are got after data preprocessing._
@@ -150,7 +150,7 @@ _* [Analogical reasoning](http://arxiv.org/pdf/1301.3781.pdf) is evaluated by ac
 
 _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html) is evaluated by Spearman's Rank._
 
-_* All the above experiments were run with the configuration of CBOW + negative sampling 5. For DWE, the data block size is set as 100MB._
+_* All the above experiments were run with the configuration like that:`-cbow 1 -size 300 -alpha 0.05 -epoch 20 -window 5 -sample 0.0001 -hs 0 -negative 5 -mincount 5`. For DWE, the data block size is set as 100MB._
 
 ## Traning Suggestion
 
