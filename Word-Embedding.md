@@ -97,6 +97,8 @@ set is_pipeline=1
 mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipeline %is_pipeline% -max_preload_data_size %max_preload_data_size% -alpha %alpha% -data_block_size %data_block_size% -train_file %train_file% -output %output% -threads %threads% -size %size% -binary %binary% -cbow %cbow% -epoch %epoch% -negative %negative% -hs %hs% -sample %sample% -min_count %mincount% -window %window% -stopwords %stopwords% -sw_file %sw_file% -read_vocab %read_vocab% -use_adagrad %use_adagrad%  2>&1 1>%log_file%
 ```
 
+* It need to mentioned that training file `train_file` like enwiki2014 should be divided into n small dataset and put it on different machines.Every machine own the whole vocab dictionary `read_vocab` and stop word file `sw_file`.
+
 ### Basic Model Setting
 * `size` , word embedding size.
 * `cbow` , 0 or 1, default 1, whether to use cbow, otherwise skip-gram.
