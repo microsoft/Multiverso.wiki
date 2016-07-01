@@ -128,7 +128,7 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 * `server_endpoint_file` , server ZMQ socket endpoint file in MPI - free version.
 
 ## Output File Format
-The final word embedding will be saved in **rank 0** machine. Below is an example of output file. You could use the word embedding in other tasks easily.All of values are separated by whitespace.
+The final word embedding will save in **rank 0** machine. Below is an example of output file. You could use the word embedding in other tasks easily.All of values are separated by whitespace.
 ```
 word_number_m word_embeeding_size_n
 word_name_1 dimension_1_of_word_1 dimension_2_of_word_1 ... dimension_n_of_word_1
