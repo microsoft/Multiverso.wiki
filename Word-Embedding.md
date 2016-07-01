@@ -141,7 +141,7 @@ We report the performance of the DWE tool on the English versions of Wiki2014. T
 
 | Progarm Name    |    Dataset   |      Token      |   Dimension | Machine | Analogical reasoning | WS353 | Time   | 
 | --------------- | ------------ | --------------- | ----------- | ------- | -------------------- | ----- | ------ |
-| Google Word2Vec | Wiki2014(en) | 340,288,3423    |     300     |    1    |         60.9%        | 61.5% | 61800s |
+| Google Word2Vec | Wiki2014(en) | 340,288,3423    |     300     |    1    |         60.9%        | 61.5% | 52340s |
 | DMTK Word2Vec   | Wiki2014(en) | 340,288,3423    |     300     |    4    |         65.3%        | 75.1% | 23484s |
 
 _* The dataset statistics are got after data preprocessing._
