@@ -1,6 +1,6 @@
 # Word Embedding
 
-The Distributed Word Embedding tool is a parallelization of the Word2Vec algorithm on top of our DMTK parameter server. It provides an efficient "scaling to industry size" solution for word embedding.
+The Distributed Word Embedding tool is a parallelization of the Word2Vec algorithm on top of DMTK parameter server. It provides an efficient "scaling to industry size" solution for word embedding.
 
 For more details, please view our website [http://www.dmtk.io](http://www.dmtk.io).
 
@@ -97,7 +97,7 @@ set is_pipeline=1
 mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipeline %is_pipeline% -max_preload_data_size %max_preload_data_size% -alpha %alpha% -data_block_size %data_block_size% -train_file %train_file% -output %output% -threads %threads% -size %size% -binary %binary% -cbow %cbow% -epoch %epoch% -negative %negative% -hs %hs% -sample %sample% -min_count %mincount% -window %window% -stopwords %stopwords% -sw_file %sw_file% -read_vocab %read_vocab% -use_adagrad %use_adagrad%  2>&1 1>%log_file%
 ```
 
-* It need to mentioned that training file `train_file` like enwiki2014 should be divided into n small dataset and put it on different machines.Every machine own the whole vocab dictionary `read_vocab` and stop word file `sw_file`.
+* It need to mentioned that training file `train_file` like enwiki2014 should be **divided into n small dataset** and put it on different machines.Every machine own the whole vocab dictionary `read_vocab` and stop word file `sw_file`.
 
 ### Basic Model Setting
 * `size` , word embedding size.
@@ -128,7 +128,7 @@ mpiexec.exe -machinefile machine_file.txt -port 9141 WordEmbedding.exe -is_pipel
 * `server_endpoint_file` , server ZMQ socket endpoint file in MPI - free version.
 
 ## Output File Format
-Below is an example of output file. You could use the word embedding in other tasks easily.All of values are separated by whitespace.
+The final word embedding will be saved in **rank 0** machine. Below is an example of output file. You could use the word embedding in other tasks easily.All of values are separated by whitespace.
 ```
 word_number_m word_embeeding_size_n
 word_name_1 dimension_1_of_word_1 dimension_2_of_word_1 ... dimension_n_of_word_1
