@@ -150,7 +150,7 @@ _* [Analogical reasoning](http://arxiv.org/pdf/1301.3781.pdf) is evaluated by ac
 
 _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim353.html) is evaluated by Spearman's Rank._
 
-_* All the above experiments were run with the configuration like that:`-cbow 1 -size 300 -alpha 0.05 -epoch 20 -window 5 -sample 0.0001 -hs 0 -negative 5 -mincount 5`. For DWE, the data block size is set as 100MB._
+_* All the above experiments were run with the configuration like that:`-cbow 1 -size 300 -alpha 0.05 -epoch 20 -window 5 -sample 0.0001 -hs 0 -negative 5 -mincount 5`. For DWE, the data block size is set as `-data_block_size 100000000`(100MB)._
 
 ## Traning Suggestion
 
