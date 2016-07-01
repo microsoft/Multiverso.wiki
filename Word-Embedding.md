@@ -139,10 +139,10 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 
 We report the performance of the DWE tool on the English versions of **Wiki2014** which contains **340,288,3423** tokens. The performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
 
-| Progarm Name     |  Dimension   | Machine | Analogical Reasoning | WS353 | Time   | 
-| :--------------: | :----------: | :-----: | :------------------: | :---: | :----: |
-| Google Word2Vec  |      300     |    1    |         62.7%        | 64.4% | 52340s |
-| DMTK Word2Vec    |      300     |    4    |         65.3%        | 75.1% | 23484s |
+| Progarm Name      |  Dimension   | Machine | Analogical Reasoning | WS353 | Time   | 
+| :---------------: | :----------: | :-----: | :------------------: | :---: | :----: |
+|  Google Word2Vec  |      300     |    1    |         62.7%        | 64.4% | 52340s |
+|   DMTK Word2Vec   |      300     |    4    |         65.3%        | 75.1% | 23484s |
 
 _* The dataset statistics are got after data preprocessing._
 
