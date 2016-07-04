@@ -16,7 +16,7 @@ make
 
 Windows Installation
 
-1. Get and build the DMTK Framework multiverso.
+1. Get and build the DMTK Framework Multiverso.
 
 2. Open Multiverso.sln, change configuration and platform to Release and x64, set the include and lib path of multiverso in WordEmbedding project property.
  
@@ -46,10 +46,10 @@ WordEmbedding.exe -param_name %param_name%
 To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you need to determine which machines you will used,and make a machine file like that:
 
 ```
+10.153.151.126:12400
 10.153.151.127:12400
-10.153.151.127:12401
-10.153.151.127:12402
-10.153.151.127:12403
+10.153.151.128:12400
+10.153.151.129:12400
 ```
 
 And you need to setup a listening process in every machine:
@@ -137,7 +137,7 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 ```
 ## Performance
 
-We report the performance of the DWE tool on the English versions of **Wiki2014** which contains **340,288,3423** tokens. The performances of DWE are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
+We report the performance of the Distributed Word Embedding tool on the English versions of **Wiki2014** which contains **340,288,3423** tokens. The performances of Distributed Word Embedding are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
 
 | Progarm Name      |  Dimension   | Machine | Analogical Reasoning | WS353 | Time   | 
 | :---------------: | :----------: | :-----: | :------------------: | :---: | :----: |
@@ -173,6 +173,12 @@ _* All the above experiments were run with the configuration like that:`-cbow 1 
 * `is_pipeline = 0` means the training model will train and request parameters in parallel. Which could help to reduce the training time. 
 
 * You could try setting a larger number of `threads` with the risk of lower accuracy.
+
+## References
+
+[1] Tomas Mikolov, Kai Chen, Greg Corrado, and Jeffrey Dean.<a href="http://arxiv.org/pdf/1301.3781.pdf">Efficient Estimation of Word Representations in Vector Space</a>.In Proceedings of Workshop at ICLR, 2013.
+
+
 
 
 
