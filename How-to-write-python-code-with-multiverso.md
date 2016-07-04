@@ -22,6 +22,8 @@ print mv.is_master_worker()
 mv.shutdown()
 ```
 
+Detailed api documents can be found in docstring of [api.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/api.py) and [tables.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/tables.py).
+
 ## About the master worker
 Some things should only be done in specific worker, such as validation, outputting the results and so on. So you can benefit from mv.is_master_worker() api to mark worker 0 as the master one to complete these tasks.
 For example, if you want to make sure only one process will output the validation results, you can write similar code below.
@@ -66,6 +68,8 @@ W = sharedvar.mv_shared(
     borrow=True
 )
 
+Detailed api documents can be found in docstring of [sharedvar.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/sharedvar.py)
+
 # build the model
 
 # train the model
@@ -74,7 +78,8 @@ W = sharedvar.mv_shared(
 W.mv_sync()
 
 
-# If you want to sync all variables created by `sharedvar.mv_shared`, you can use this function
+# If you want to sync all variables created by `sharedvar.mv_shared`, you can use this function.
+# It will add the gradients (delta value) to the server and update the latest value from the server.
 sharedvar.sync_all_mv_shared_vars()
 ```
 
@@ -105,6 +110,7 @@ mvnpm = param_manager.MVNetParamManager(network)
 mvnpm.sync_all_param()
 ```
 
+Detailed api documents can be found in docstring of [param_manager.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/lasagne_ext/param_manager.py)
 
 # Run your multiverso program with 4 processes
 Here is an example of running logistic regression with multi-process.
