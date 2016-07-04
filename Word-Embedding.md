@@ -20,17 +20,7 @@ Windows Installation
 
 2. Open Multiverso.sln, change configuration and platform to Release and x64, set the include and lib path of multiverso in WordEmbedding project property.
  
-3. Enable openmp 2.0 support. To set this compiler option in the Visual Studio development environment,you need to:
-
-     1) Open the **project's Property** Pages dialog box.
-
-     2) Expand the **Configuration Properties** node.
-
-     3) Expand the **C/C++** node.
-
-     4) Select the **Language property** page.
-
-     5) Modify the **OpenMP Support property**,change to "yes".
+3. Enable openmp 2.0 support.
 
 4. Build the solution.
 
