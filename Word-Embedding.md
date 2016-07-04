@@ -1,8 +1,6 @@
 # Word Embedding
 
-The Distributed Word Embedding tool is a parallelization of the Word2Vec algorithm on top of DMTK parameter server. It provides an efficient "scaling to industry size" solution for word embedding.
-
-For more details, please view our website [http://www.dmtk.io](http://www.dmtk.io).
+The Distributed Word Embedding tool is a parallelization of the Word2Vec algorithm on top of Multiverso. It provides an efficient "scaling to industry size" solution for word embedding.
 
 ## How to install
 
@@ -48,10 +46,10 @@ WordEmbedding.exe -param_name %param_name%
 To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you need to determine which machines you will used,and make a machine file like that:
 
 ```
-msraml-srv06
-msraml-srv07
-msraml-srv08
-msraml-srv09
+10.153.151.127:12400
+10.153.151.127:12401
+10.153.151.127:12402
+10.153.151.127:12403
 ```
 
 And you need to setup a listening process in every machine:
