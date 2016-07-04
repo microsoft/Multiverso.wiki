@@ -67,9 +67,6 @@ W = sharedvar.mv_shared(
     name='W',
     borrow=True
 )
-```
-
-Detailed api documents can be found in docstring of [sharedvar.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/sharedvar.py)
 
 # build the model
 
@@ -87,6 +84,8 @@ sharedvar.sync_all_mv_shared_vars()
 `mv_shared` is just a wrapper of `theano.shared`. It acts same as `theano.shared`, while making it more convenient to sync values.
 
 `add` and `get` can also be used to sync parameters if you don't use shared variables.
+
+Detailed api documents can be found in docstring of [sharedvar.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/sharedvar.py)
 
 
 # How to use multiverso in lasagne
