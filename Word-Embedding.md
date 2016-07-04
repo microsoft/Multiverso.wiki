@@ -46,10 +46,10 @@ WordEmbedding.exe -param_name %param_name%
 To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php),you need to determine which machines you will used,and make a machine file like that:
 
 ```
-10.153.151.126:12400
-10.153.151.127:12400
-10.153.151.128:12400
-10.153.151.129:12400
+10.153.151.126
+10.153.151.127
+10.153.151.128
+10.153.151.129
 ```
 
 And you need to setup a listening process in every machine:
