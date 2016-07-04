@@ -67,6 +67,7 @@ W = sharedvar.mv_shared(
     name='W',
     borrow=True
 )
+```
 
 Detailed api documents can be found in docstring of [sharedvar.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/sharedvar.py)
 
