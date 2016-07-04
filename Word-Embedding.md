@@ -1,6 +1,6 @@
 # Word Embedding
 
-The Distributed Word Embedding tool is a parallelization of the Word2Vec algorithm on top of Multiverso. It provides an efficient "scaling to industry size" solution for word embedding.
+The DMTK Word Embedding tool is a parallelization of the Word2Vec algorithm on top of Multiverso. It provides an efficient "scaling to industry size" solution for word embedding.
 
 ## How to install
 
@@ -127,7 +127,7 @@ word_name_m dimension_1_of_word_m dimension_2_of_word_m ... dimension_n_of_word_
 ```
 ## Performance
 
-We report the performance of the Distributed Word Embedding tool on the English versions of **Wiki2014** which contains **340,288,3423** tokens. The performances of Distributed Word Embedding are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
+We report the performance of the DMTK Word Embedding tool on the English versions of **Wiki2014** which contains **340,288,3423** tokens. The performances of DMTK Word Embedding are given as follows. The experiments are run on 20 cores of Intel Xeon E5-2670 CPU on each machine.
 
 | Progarm Name      |  Dimension   | Machine | Analogical Reasoning | WS353 | Time   | 
 | :---------------: | :----------: | :-----: | :------------------: | :---: | :----: |
