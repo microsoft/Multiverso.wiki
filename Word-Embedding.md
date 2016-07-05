@@ -2,28 +2,6 @@
 
 The DMTK Word Embedding tool is a parallelization of the Word2Vec algorithm on top of Multiverso. It provides an efficient "scaling to industry size" solution for word embedding.
 
-## How to install
-
-Linux Installation
-
-```
-cd multiverso/Applications/WordEmbedding
-
-cmake CMakeLists.txt
-
-make
-```
-
-Windows Installation
-
-1. Get and build the DMTK Framework Multiverso.
-
-2. Open Multiverso.sln, change configuration and platform to Release and x64, set the include and lib path of multiverso in WordEmbedding project property.
- 
-3. Enable openmp 2.0 support.
-
-4. Build the solution.
-
 ## How to run
 
 For single machine training, run 
