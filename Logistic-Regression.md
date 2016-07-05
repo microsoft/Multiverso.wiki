@@ -2,7 +2,7 @@
 
 This tool is a distributed implementation of the Logistic Regression with (Asynchronous) Stochastic Gradient Descent and FTRL-Proximal algorithm on top of Multiverso. 
 
-Follow the [build guide](https://github.com/Microsoft/multiverso/wiki/Setup-Multiverso) to download and install.
+Follow the [build guide](https://github.com/Microsoft/multiverso/wiki/Setup-Multiverso) to download and install first.
 
 ##How to run
 
