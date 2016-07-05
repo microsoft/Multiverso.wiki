@@ -54,7 +54,7 @@ supported, namely `ArrayTableHandler` and `MatrixTableHandler`.
 
 `ArrayTableHandler` is used to sync array-like (one-dimensional) value.
 
-Although our model tends to be a matrix, when using `torch.nn` package we can
+Although the model tends to be a matrix, when using `torch.nn` package we can
 get the flattened parameters and gradients with
 [module.getParameters()](https://github.com/torch/nn/blob/master/doc/module.md#flatparameters-flatgradparameters-getparameters).
 So in most cases, we should use `ArrayTableHandler` instead of
