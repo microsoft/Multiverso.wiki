@@ -33,7 +33,7 @@ multiverso.is_master = multiverso.worker_id == 0
 
 Create a Table Handlder as an interface for syncing issues.
 
-#### Assumptions and Clarifications:
+#### Note:
 
 1. `model` variable is a
    [Module](https://github.com/torch/nn/blob/master/doc/module.md#module)
@@ -80,7 +80,7 @@ needed:
 
 #### Assumptions and Clarifications:
 
-1. `learingRate` variable is the learing rate maintained by ourselves.
+1. `learingRate` variable is the learing rate maintained by the program.
 1. Only gradients (delta value) should be passed to the table handler.
 1. This step should overwrite other changes to `params` variable, so we use
    `params:copy()` here.
