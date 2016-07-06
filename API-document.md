@@ -69,12 +69,6 @@
               option.num_rows = 10; option.num_cols = 20; 
               auto table = MV_CreateTable(option);
 
-  * Table supported in Multiverso
-
-     | TableType | OptionType | Description |
-     | --------- | ---------- | ----------- | 
-     | ArrayTable | ArrayTableOption | | 
-
 
 ## ArrayTable
 
@@ -97,12 +91,14 @@ class ArrayTable
 2. **Get** -- Get the latest parameters from server
   * API: `void Get(T* data, size_t size)`
   * Argument: a user-allocated array.
-  * Note: the request is blocking call. When the call finishes, the array represented by `data` stores the latest parameters.
+
+3. **GetAsync** -- Get the latest parameters from server
+  * API: `int GetAsync(T* data, size_t size)`
+  * Argument: a user-allocated array.
 
 3. **Add** -- Add the update to server
   * API: `void Add(T* data, size_t size)`
   * Argument: a user-allocated array which stores the delta to be updated
-  * Note: the request is non-blocking call. The call returns immediately.
 
 ## MatrixTable
 
