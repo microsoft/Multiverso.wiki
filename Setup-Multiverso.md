@@ -6,17 +6,20 @@ You can build the source code of Multiverso and install on your machines. This p
 git clone https://github.com/Microsoft/multiverso.git
 ```
 
-Besides, Multiverso depends on MPI. You need to install [MSMPIv7(windows)]() or [OpenMPI(Linux)]() for the build.
-
 ### Windows
 
-Multiverso can be built on Windows with Visual Studio 2013. Open the `Multiverso.sln` and build.
+You need a 64 bit Windows for using Multiverso.
 
-### Linux
+Multiverso depends on MPI. Please install the latest version of [MSMPIv7(windows)](https://msdn.microsoft.com/en-us/library/windows/desktop/bb524831(v=vs.85).aspx) firstly.
 
+Open the `Multiverso.sln` with [Microsoft Visual Studio 2013](https://www.visualstudio.com/downloads/download-visual-studio-vs) and build.
+
+### Ubuntu
+
+Run 
 ```
-mkdir build
-cd build
-cmake ..
-make -j4 && make install
+sudo apt-get install libopenmpi-dev openmpi-bin build-essential cmake git
+git clone https://github.com/Microsoft/multiverso.git && cd multiverso
+mkdir build && cd build
+cmake .. && make && sudo make install
 ```
