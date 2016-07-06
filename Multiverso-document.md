@@ -1,6 +1,6 @@
 # Multiverso 
 
-Multiverso provides a parameter server architecture to scale machine learning tasks to distributed clusters. For each Multiverso job, computing nodes are logically grouped into two categories -- server nodes and worker nodes. A group of server nodes are serving for the model storage and access. The global shared parameters are distributed at server nodes and each server node maintains one model partition. The workload and training data are distributed at a group of worker nodes. Each worker node, where client programs run on, contains a partition of training data and trains on its data partition based on the local model replica. The local model replica is **Get** from the parameter server and the producing updates is **Add** to the parameter server.
+Multiverso provides a parameter server architecture to scale machine learning tasks to distributed clusters. For each Multiverso job, computing nodes are logically grouped into two categories -- server nodes and worker nodes. A group of server nodes are serving for the model storage and access. The global shared parameters are distributed at server nodes and each server node maintains one model partition. The workload and training data are distributed at a group of worker nodes. Each worker node, where client programs run on, contains a partition of training data and trains on its data partition based on the local model replica. The local model replica is Get from the parameter server and the producing updates is Add to the parameter server.
  
 
 ## Example
