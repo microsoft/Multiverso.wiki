@@ -140,7 +140,7 @@ _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim3
 
 _* All the above experiments were run with the configuration like that:`-cbow 1 -size 300 -alpha 0.05 -epoch 20 -window 5 -sample 0.0001 -hs 0 -negative 5 -mincount 5 -use_adagrad 0`. For DWE, the data block size is set as `-data_block_size 100000000`(100MB)._
 
-_* Take the best result in 20 epoch in 4 experiments for the final result._
+_* Take the best result in 20 epoch in experiments for the final result._
 
 Convergence is as follows：
 
