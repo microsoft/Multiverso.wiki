@@ -140,7 +140,7 @@ _* [WS353](http://www.cs.technion.ac.il/~gabr/resources/data/wordsim353/wordsim3
 
 _* All the above experiments were run with the configuration like that:`-cbow 1 -size 300 -alpha 0.05 -epoch 20 -window 5 -sample 0.0001 -hs 0 -negative 5 -mincount 5`. For DWE, the data block size is set as `-data_block_size 100000000`(100MB)._
 
-The Convergence is as follows：
+Convergence is as follows：
 
 ![Analogical Reasoning google vs dmtk.png](https://github.com/Microsoft/multiverso/blob/master/Applications/WordEmbedding/example/imges/Analogical%20Reasoning%20google%20vs%20dmtk.png)
 
