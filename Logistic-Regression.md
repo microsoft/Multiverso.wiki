@@ -63,7 +63,7 @@ output_file=D:/LogReg/ftrl.out
 * `init_model_file`, when provided, will load model data when init
 * `output_model_file`, path to save binary model data
 * `train_file`, training data
-* `test_file`, testing data, the tool prints test error every epoch
+* `test_file`, testing data, the tool prints test error every epoch if test_file is provided
 * `output_file`, path to save test result
 
 train_file and test_file can use semicolon to separate multiple files.
