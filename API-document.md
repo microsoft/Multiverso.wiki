@@ -70,7 +70,9 @@
               auto table = MV_CreateTable(option);
 
 
-## ArrayTable
+## Table
+
+### ArrayTable
 
 ArrayTable is a distributed shared array within workers and servers. 
 
@@ -81,12 +83,32 @@ template <typename T>
 class ArrayTable
 ```
 
+### MatrixTable
+
+MatrixTable is a distributed shared matrix within workers and servers. 
+
+**header file**: `#include <multiverso/table/matrix_table.h>`
+
+```
+template <typename T>
+class MatrixTable
+```
+
+### API
+
 1. **Create** -- Create a table handler for use
-  * Example: 
+  * ArrayTable Example: 
     
             ArrayTableOption option;
             option.size = 1000;
             ArrayWorker<int>* table = MV_CreateTable(option);
+
+  * MatrixTable Example: 
+    
+            MatrixTableOption option;
+            option.num_rows = 100;
+            option.num_cols = 10;
+            MatrixWorker<int>* table = MV_CreateTable(option);
 
 2. **Get** -- Get the latest parameters from server
   * API: `void Get(T* data, size_t size)`
@@ -99,46 +121,17 @@ class ArrayTable
   * Return: handle of the request.
   * Note: the request is asynchonous. Call `Wait(handle)` to make sure the request is finished
 
-3. **Add** -- Add the update to server
+4. **Add** -- Add the update to server
   * API: `void Add(T* data, size_t size)`
   * Argument: a user-allocated array which stores the delta to be updated
   * Note: the request is sync(blocking) call. When the call finishes, the array represented by `data` is updated in the parameter server.
 
-4. **AddAsync** -- Add the update to server, async version.
+5. **AddAsync** -- Add the update to server, async version.
   * API: `int AddAsync(T* data, size_t size)`
   * Argument: a user-allocated array.
   * Return: handle of the request.
   * Note: the request is asynchonous. Call `Wait(handle)` to make sure the request is finished
 
-5 **Wait** -- Wait(block current thread) until the asynchronous request finished.
+6. **Wait** -- Wait(block current thread) until the asynchronous request finished.
   *API: `void Wait(int handle)`
   *Argument: request handle which is returned by `GetAsync` or `AddAsync`
-
-## MatrixTable
-
-MatrixTable is a distributed shared matrix within workers and servers. 
-
-**header file**: `#include <multiverso/table/matrix_table.h>`
-
-```
-template <typename T>
-class MatrixTable
-```
-
-1. **Create** -- Create a table handler for use
-  * Example: 
-    
-            MatrixTableOption option;
-            option.num_rows = 100;
-            option.num_cols = 10;
-            MatrixWorker<int>* table = MV_CreateTable(option);
-
-2. **Get** -- Get the whole from server
-  * API: `void Get(T* data, size_t size)`
-  * Argument: `data` is a user-allocated buffer, with `size` equal to `num_rows * num_cols`
-  * Note: the request is blocking call. When the call finishes, the array represented by `data` stores the latest parameters.
-
-3. **Add** -- Add the update to server
-  * API: `void Add(T* data, size_t size)`
-  * Argument: a user-allocated buffer which stores the delta to be updated
-  * Note: the request is non-blocking call. The call returns immediately.
