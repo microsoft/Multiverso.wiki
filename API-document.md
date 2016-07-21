@@ -91,14 +91,28 @@ class ArrayTable
 2. **Get** -- Get the latest parameters from server
   * API: `void Get(T* data, size_t size)`
   * Argument: a user-allocated array.
+  * Note: the request is sync(blocking) call. When the call finishes, the array represented by `data` stores the latest parameters.
 
-3. **GetAsync** -- Get the latest parameters from server
+3. **GetAsync** -- Get the latest parameters from server, async version
   * API: `int GetAsync(T* data, size_t size)`
   * Argument: a user-allocated array.
+  * Return: handle of the request.
+  * Note: the request is asynchonous. Call `Wait(handle)` to make sure the request is finished
 
 3. **Add** -- Add the update to server
   * API: `void Add(T* data, size_t size)`
   * Argument: a user-allocated array which stores the delta to be updated
+  * Note: the request is sync(blocking) call. When the call finishes, the array represented by `data` is updated in the parameter server.
+
+4. **AddAsync** -- Add the update to server, async version.
+  * API: `int AddAsync(T* data, size_t size)`
+  * Argument: a user-allocated array.
+  * Return: handle of the request.
+  * Note: the request is asynchonous. Call `Wait(handle)` to make sure the request is finished
+
+5 **Wait** -- Wait(block current thread) until the asynchronous request finished.
+  *API: `void Wait(int handle)`
+  *Argument: request handle which is returned by `GetAsync` or `AddAsync`
 
 ## MatrixTable
 
