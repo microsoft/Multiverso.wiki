@@ -133,5 +133,5 @@ class MatrixTable
   * Note: the request is asynchonous. Call `Wait(handle)` to make sure the request is finished
 
 6. **Wait** -- Wait(block current thread) until the asynchronous request finished.
-  *API: `void Wait(int handle)`
-  *Argument: request handle which is returned by `GetAsync` or `AddAsync`
+  * API: `void Wait(int handle)`
+  * Argument: request handle which is returned by `GetAsync` or `AddAsync`
