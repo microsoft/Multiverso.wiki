@@ -5,7 +5,7 @@ Multiverso provides a parameter server architecture to scale machine learning ta
 
 ## Example
 
-An Multiverse example is shown as follow.
+A Multiverse example is shown as follow.
 
 ```
 #include <multiverso/multiverso.h>
