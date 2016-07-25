@@ -16,6 +16,7 @@
 * Multiverso binding
   * [lua](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Lua-Binding)
   * [python](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Theano-Lasagne-Binding)
+* [Run in docker](https://github.com/Microsoft/DMTK/wiki/Run-in-docker)
 
 **FTLBoost**
 * [Installation Guide](https://github.com/Microsoft/FTLBoost/wiki/Installation-Guide)
