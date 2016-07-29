@@ -47,6 +47,7 @@ output_file=D:/LogReg/ftrl.out
 * `minibatch_size`, LogReg use mini-batch sgd to do optimization, this is the mini-batch size.
 * `use_ps`, specify whether to use parameter server or not. [true] will use DMTK framework.
 * `learning_rate`, initial learning rate for sgd updater
+* 'learning_rate_coef', we use max(1e-3, initial - (update count - learning rate coef * minibatch size)) to update the learning rate.
 * `regular_coef`, coefficient for regularization term 
 
 ### Parameter server configure
