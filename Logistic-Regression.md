@@ -10,6 +10,7 @@ For single machine training, run
 ```
 LogisticRegression config_file_path
 ```
+[Here](https://github.com/Microsoft/multiverso/tree/master/Applications/LogisticRegression/example) is a simple example for training [MNIST data set](http://yann.lecun.com/exdb/mnist/) on single machine without parameter server. 
 
 To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc/v1.8/man1/mpirun.1.php)
 ```
