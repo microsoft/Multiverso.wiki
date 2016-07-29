@@ -16,7 +16,7 @@ To run in a distributed environment, run with [MPI](https://www.open-mpi.org/doc
 mpirun -m $machine_file LogisticRegression config_file_path
 ```
 
-### Configure file
+## Configure file
 
 Configure file is used to configure the setting of training. It is a text file, each line of which is formatted as `key=value`. Below is a simple example to show the format of the config file. Suppose we're going to train a linear model with 100000-dimensions features with FTRL. 
 
