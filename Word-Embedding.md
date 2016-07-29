@@ -166,7 +166,7 @@ Convergence is as follows：
 
 * Hierarchical softmax could get high quality word embedding in few epoch. But negative sample is faster and their performance are almost same when converged. You can set `hs = 0` and change `negative`.
 
-* `is_pipeline = 0` means the training model will train and request parameters in parallel. Which could help to reduce the training time. 
+* `is_pipeline = 1` means the training model will train and request parameters in parallel. Which could help to reduce the training time. 
 
 * You could try setting a larger number of `threads` with the risk of lower accuracy.
 
