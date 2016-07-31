@@ -1,5 +1,3 @@
-# Multiverso Caffe Benchmark
-
 Note: This benchamrk is a work in progress, we will add more experiments and documents later.
 
 ## Task Description
