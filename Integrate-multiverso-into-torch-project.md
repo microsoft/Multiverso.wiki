@@ -58,11 +58,11 @@ initial model for better training performance.
 
 Multiverso use master strategy to initialize model.  Only the init_value from
 the master will be used in the initial model on the server and then all workers
-fetch same initial models after finishing the contributing phase.
+fetch same initial models.
 
 ```lua
 -- Create ArrayTableHandler for syncing parameters. In the constructor, Only
--- the init_value from the master will be used in the initial model
+-- the init_value from the master worker will be used in the initial model
 local tbh = multiverso.ArrayTableHandler:new(size, params)
 -- Wait for finishing the initializing phase.
 multiverso.barrier()
