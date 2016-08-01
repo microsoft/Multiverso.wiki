@@ -14,6 +14,7 @@ Here are some pages to get start.
   * Deep Learning
     * [Torch](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Binding-Benchmark)
     * [Theano](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Binding-Benchmark)
+    * [Caffe](https://github.com/Microsoft/multiverso/wiki/Multiverso-Caffe-Benchmark)
 * Multiverso binding
   * [lua](https://github.com/Microsoft/multiverso/wiki/Multiverso-Torch-Lua-Binding)
   * [python](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Theano-Lasagne-Binding)
