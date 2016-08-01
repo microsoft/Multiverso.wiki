@@ -68,8 +68,7 @@ The `size` should be a `number` equal to the size of value we want to sync.
 
 If init_value is nil, zeros will be used to initialize the table, otherwise
 the table will be initialized as the init_value.
-*Notice*: if the init_value is different in different processes, the average of
-them will be used.
+*Notice*: Only the init_value from the master will be used!
 
 #### ArrayTableHandler:add(data, sync)
 
