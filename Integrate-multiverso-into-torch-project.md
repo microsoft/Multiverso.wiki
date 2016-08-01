@@ -56,13 +56,13 @@ local tbh = multiverso.ArrayTableHandler:new(params:size(1))
 Before actual training, we also need to make sure each worker has the same
 initial model for better training performance.
 
-Multiverso use equality strategy to initialize model.  All workers contribute
-equally to the initial model on the server and then fetch same initial models
-after finishing the contributing phase.
+Multiverso use master strategy to initialize model.  Only the init_value from
+the master will be used in the initial model on the server and then all workers
+fetch same initial models after finishing the contributing phase.
 
 ```lua
--- Create ArrayTableHandler for syncing parameters. In the constructor, All
--- workers contribute equally to the initial model
+-- Create ArrayTableHandler for syncing parameters. In the constructor, Only
+-- the init_value from the master will be used in the initial model
 local tbh = multiverso.ArrayTableHandler:new(size, params)
 -- Wait for finishing the initializing phase.
 multiverso.barrier()
