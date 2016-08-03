@@ -99,12 +99,14 @@ W = sharedvar.mv_shared(
 
 # train the model
 
-# When you are ready to add the delta of the variable to parameter server and sync the latest value, you can run this function
+# When you are ready to add the delta of the variable to parameter
+# server and sync the latest value, you can run this function
 W.mv_sync()
 
 
-# If you want to sync all variables created by `sharedvar.mv_shared`, you can use this function.
-# It will add the gradients (delta value) to the server and update the latest value from the server.
+# If you want to sync all variables created by `sharedvar.mv_shared`,
+# you can use this function. It will add the gradients (delta value)
+# to the server and update the latest value from the server.
 sharedvar.sync_all_mv_shared_vars()
 ```
 
@@ -133,7 +135,8 @@ mvnpm = param_manager.MVNetParamManager(network)
 
 # Train the model
 
-# When you are ready to add the delta of the variable in this model to the parameter server and get the latest value, you can run this function
+# When you are ready to add the delta of the variable in this model to the parameter
+# server and get the latest value, you can run this function
 mvnpm.sync_all_param()
 ```
 
