@@ -1,5 +1,6 @@
 **DMTK**
 * [Overview](https://github.com/Microsoft/DMTK/wiki)
+* [News](https://github.com/Microsoft/DMTK/wiki/News)
 
 **Multiverso**
 * [Overview](https://github.com/Microsoft/multiverso/wiki/Overview)
@@ -18,13 +19,13 @@
   * [python](https://github.com/Microsoft/multiverso/wiki/Multiverso-Python-Theano-Lasagne-Binding)
 * [Run in docker](https://github.com/Microsoft/DMTK/wiki/Run-in-docker)
 
-**LGBoost**
-* [Installation Guide](https://github.com/Microsoft/LGBoost/wiki/Installation-Guide)
-* [Quick Start](https://github.com/Microsoft/LGBoost/wiki/Quick-Start)
-* [Parallel Learning Guide](https://github.com/Microsoft/LGBoost/wiki/Parallel-Learning-Guide)
-* [Feature Highlight](https://github.com/Microsoft/LGBoost/wiki/Feature-Highlight)
-* [Parameters](https://github.com/Microsoft/LGBoost/wiki/Parameters)
-* [Experiment](https://github.com/Microsoft/LGBoost/wiki/Experiments)
-  * [Comparison Experiment](https://github.com/Microsoft/LGBoost/wiki/Experiments#comparison-experiment)
-  * [Parallel Experiment](https://github.com/Microsoft/LGBoost/wiki/Experiments#parallel-experiment)
+**LightGBM**
+* [Installation Guide](https://github.com/Microsoft/LightGBM/wiki/Installation-Guide)
+* [Quick Start](https://github.com/Microsoft/LightGBM/wiki/Quick-Start)
+* [Parallel Learning Guide](https://github.com/Microsoft/LightGBM/wiki/Parallel-Learning-Guide)
+* [Feature Highlight](https://github.com/Microsoft/LightGBM/wiki/Feature-Highlight)
+* [Parameters](https://github.com/Microsoft/LightGBM/wiki/Parameters)
+* [Experiment](https://github.com/Microsoft/LightGBM/wiki/Experiments)
+  * [Comparison Experiment](https://github.com/Microsoft/LightGBM/wiki/Experiments#comparison-experiment)
+  * [Parallel Experiment](https://github.com/Microsoft/LightGBM/wiki/Experiments#parallel-experiment)
 
