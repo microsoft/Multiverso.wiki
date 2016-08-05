@@ -18,7 +18,7 @@ Run ```$sh ./build.sh``` to install the program.
 
 # Running LightLDA
 
-    We provide some quick guidelines as follows for your reference. You can get get more detailed instructions about command line arguments by running ```$./lightlda --help```
+We provide some quick guidelines as follows for your reference. You can get get more detailed instructions about command line arguments by running ```$./lightlda --help```
 
 * Preprocess 
     LightLDA takes specific binary format as its input. To run LightLDA you should first convert your own data to the format supported by LightLDA. A tool is provided to convert the LibSVM-format data to LightLDA-format data. So for simplicity, you can prepare your dataset in the LibSVM format first. In the following steps, we assume your dataset is in LibSVM format.
