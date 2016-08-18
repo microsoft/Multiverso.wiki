@@ -44,7 +44,9 @@ Programming with Multiverso follows the following steps.
 
 2. Create table, which is the abstraction 
 
-           ArrayWorker<int>*  table = MV_CreateTable(ArrayTableOption<int>(array_size));
+          ArrayTableOption<int> option;
+          option.size = 500;
+          ArrayWorker<int>*  table = MV_CreateTable(option);
 
 3. Write your main logic, for example your machine learning algorithm, by accessing the global parameter with Table API
 
