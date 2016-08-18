@@ -15,11 +15,12 @@ A Multiverso example is shown as follow.
 using namespace multiverso;
 
 int main(int argc, char* argv []) {
-  SetCMDFlag("sync", true);
+  MV_SetFlag("sync", true);
   MV_Init(&argc, argv);
   
-  size_t array_size = 500;
-  ArrayWorker<int>*  table = MV_CreateTable(ArrayTableOption<int>(array_size));
+  ArrayTableOption<int> option;
+  option.size = 500;
+  ArrayWorker<int>*  table = MV_CreateTable(option);
 
   std::vector<int> model(100, 0);
   std::vector<int> delta(100, 1); 
@@ -38,7 +39,7 @@ Programming with Multiverso follows the following steps.
 
 1. Set the config and Init the Multiverso environment.
 
-          SetCMDFlag("sync", true); // optional
+          MV_SetFlag("sync", true); // optional
           MV_Init(&argc, argv);
 
 2. Create table, which is the abstraction 
