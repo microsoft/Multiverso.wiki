@@ -14,7 +14,7 @@ A Multiverso example is shown as follow.
 #include <multiverso/table/array_table.h>
 using namespace multiverso;
 
-int main(int argc, char* argv []) {
+int main(int argc, char* argv[]) {
   MV_SetFlag("sync", true);
   MV_Init(&argc, argv);
   
