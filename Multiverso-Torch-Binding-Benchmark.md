@@ -14,7 +14,7 @@ Please follow [this guide](https://github.com/Microsoft/multiverso/wiki/Multiver
 ## Hardware
 
 - **Hosts** : 1
-- **GPU** : Tesla K40m * 4
+- **GPU** : Tesla K40m * 8
 - **CPU** : Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
 - **Memory** : 251GB
 
