@@ -37,12 +37,12 @@ int main(int argc, char* argv[]) {
 
 Programming with Multiverso follows the following steps. 
 
-1. Set the config and Init the Multiverso environment.
+1. Set the config and initialize the Multiverso environment.
 
           MV_SetFlag("sync", true); // optional
           MV_Init(&argc, argv);
 
-2. Create table, which is the abstraction 
+2. Create table, which is the abstraction of global shared model.
 
           ArrayTableOption<int> option;
           option.size = 500;
