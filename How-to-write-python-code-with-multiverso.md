@@ -162,10 +162,10 @@ model.fit(X_train, Y_train,
           nb_epoch=nb_epoch,
           validation_data=(X_test, Y_test),
           shuffle=True,
-          callbacks=[MVCallback(model)])  # The only difference is that you add callbacks here
+          callbacks=[mvcallback(model, freq=1)])  # The only difference is that you add callbacks here
 ```
 
-The only difference from the normal keras program is that you add an extra callback function. This callback function will sync parameters every mini batch.
+The only difference from the normal keras program is that you add an extra callback function. This callback function will sync parameters every `freq` mini batch.
 
 Detailed api documents can be found in docstring of [param_manager.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/param_manager.py) and [callbacks.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/keras_ext/callbacks.py)
 
