@@ -20,6 +20,7 @@
 * [Run in docker](https://github.com/Microsoft/DMTK/wiki/Run-in-docker)
 
 **LightGBM**
+* [Overview](https://github.com/Microsoft/LightGBM/wiki)
 * [Installation Guide](https://github.com/Microsoft/LightGBM/wiki/Installation-Guide)
 * [Quick Start](https://github.com/Microsoft/LightGBM/wiki/Quick-Start)
 * [Parallel Learning Guide](https://github.com/Microsoft/LightGBM/wiki/Parallel-Learning-Guide)
