@@ -23,9 +23,9 @@
 * [Installation Guide](https://github.com/Microsoft/LightGBM/wiki/Installation-Guide)
 * [Quick Start](https://github.com/Microsoft/LightGBM/wiki/Quick-Start)
 * [Parallel Learning Guide](https://github.com/Microsoft/LightGBM/wiki/Parallel-Learning-Guide)
-* [Feature Highlight](https://github.com/Microsoft/LightGBM/wiki/Feature-Highlight)
-* [Parameters](https://github.com/Microsoft/LightGBM/wiki/Parameters)
-* [Experiment](https://github.com/Microsoft/LightGBM/wiki/Experiments)
+* [Features](https://github.com/Microsoft/LightGBM/wiki/Feature-Highlight)
+* [Configuration](https://github.com/Microsoft/LightGBM/wiki/Parameters)
+* [Experiments](https://github.com/Microsoft/LightGBM/wiki/Experiments)
   * [Comparison Experiment](https://github.com/Microsoft/LightGBM/wiki/Experiments#comparison-experiment)
   * [Parallel Experiment](https://github.com/Microsoft/LightGBM/wiki/Experiments#parallel-experiment)
 
