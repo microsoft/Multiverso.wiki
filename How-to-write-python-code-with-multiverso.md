@@ -142,6 +142,7 @@ lpm.sync_all_param()
 
 Detailed api documents can be found in docstring of [param_manager.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/param_manager.py)
 
+[Here](https://github.com/Microsoft/multiverso/tree/master/binding/python/examples/theano/lasagne) is some examples of lasagne with multiverso.
 
 # How to use multiverso in Keras
 First, add `mv.init()`, `mv.shutdown()` and `mv.barrier()` mentioned above in your codebase.
@@ -168,6 +169,8 @@ model.fit(X_train, Y_train,
 The only difference from the normal keras program is that you add an extra callback function. This callback function will sync parameters every `freq` mini batch.
 
 Detailed api documents can be found in docstring of [param_manager.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/param_manager.py) and [callbacks.py](https://github.com/Microsoft/multiverso/blob/master/binding/python/multiverso/theano_ext/keras_ext/callbacks.py)
+
+[Here](https://github.com/Microsoft/multiverso/tree/master/binding/python/examples/theano/keras) is some examples of keras with multiverso.
 
 # Run your multiverso program with 4 processes
 Here is an example of running logistic regression with multi-process.
