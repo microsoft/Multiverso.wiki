@@ -2,6 +2,10 @@
 
 This tool is a distributed implementation of the Logistic Regression with (Asynchronous) Stochastic Gradient Descent and FTRL-Proximal algorithm on top of Multiverso. 
 
+## Performance
+
+We test the tool in a Bing Ads click prediction dataset in Microsoft. The dataset is about 4TB with more than 5 billions of samples. The experiment is running on a cluster with 24 machines. Each machine has 20 physical cores and 256 GB ram and machines are connected with InfiniBand. The training of one epoch can be finished in about 18 minutes.
+
 Follow the [build guide](https://github.com/Microsoft/multiverso/wiki/Setup-Multiverso) to download and install first.
 
 ##How to run
@@ -94,7 +98,3 @@ count(size_t)label(int)weight(double)key(size_t)key(size_t)...
 ### Other configuration
 * `read_buffer_size`, use for reader to preload data. Should be larger than minibatch size * sync frequency.
 * `show_time_per_sample`, show statistic time after process each #show_time_per_sample sample, including computation, communication
-
-## Performance
-
-We test the tool in a Bing Ads click prediction dataset in Microsoft. The dataset is about 4TB with more than 5 billions of samples. The experiment is running on a cluster with 24 machines. Each machine has 20 physical cores and 256 GB ram and machines are connected with InfiniBand. The training of one epoch can be finished in about 18 minutes.
