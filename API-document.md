@@ -46,7 +46,7 @@
     | ---- | ---- | ----------- | ------------- |
     | sync | bool | Running Multiverso in Sync mode or Async mode | `true` for sync mode; `false`(default) for async mode |
     | updater | string | The updater used for server update | "simple"(default, just add what user pushes) / "sgd" / "momentum_sgd" / adagrad" / ... |
-    | opm_threads | int | Number of threads used for server update | positive integer |
+    | omp_threads | int | Number of threads used for server update | positive integer |
 
 10. **MV_CreateTable** Create table in Multiverso
 
