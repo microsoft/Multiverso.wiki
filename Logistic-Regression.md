@@ -8,7 +8,7 @@ We test the tool in a Bing Ads click prediction dataset in Microsoft. The datase
 
 Follow the [build guide](https://github.com/Microsoft/multiverso/wiki/Setup-Multiverso) to download and install first.
 
-##How to run
+## How to run
 
 For single machine training, run 
 ```
